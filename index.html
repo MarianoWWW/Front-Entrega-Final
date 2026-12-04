@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,100;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Tienda</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="./index.html">
+          <img src="./img/logo.png" alt="Logo de la tienda" />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li><a href="./pages/carrito.html" class="carrito-icono">🛒 <span id="contador-carrito"></span></a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="inicio">
+        <h1>
+          Somos una fábrica artesanal de errores con más de 0 años de
+          experiencia. Cada lata se elabora con dudas frescas, decisiones a las
+          3 AM y una pizca de "¿y si...?". Producto no apto para quienes buscan
+          paz mental. Consumir antes de pensar.
+        </h1>
+        <p class="parrafo">
+          Los errores también merecen un lugar donde guardarse. Acá los
+          envasamos, los etiquetamos y les ponemos precio, para que dejen de
+          pesar y empiecen a hacer reír.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="titulo-productos text-secondary">Nuestros productos</h2>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Made in Mariano.</p>
+      <nav>
+        <ul class="footer-list">
+          <li>
+            <img src="./img/whatsapp.png" alt="logo whatsapp" />
+            <img src="./img/instagram.png" alt="logo instagram" />
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>
